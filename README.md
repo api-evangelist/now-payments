@@ -93,15 +93,37 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Now Payments Agentic Access](https://apis.io/agentic-access/now-payments/now-payments-agentic-access/)
+- [NOWPayments Agentic Access](https://apis.io/agentic-access/now-payments/now-payments-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (19)
 
 The data models the API reads and writes.
 
 - [Invoice](https://apis.io/schemas/now-payments/invoice/)
+- [AuthRequest](https://apis.io/schemas/now-payments/now-payments-auth-request/)
+- [AuthResponse](https://apis.io/schemas/now-payments/now-payments-auth-response/)
+- [BalanceResponse](https://apis.io/schemas/now-payments/now-payments-balance-response/)
+- [CreateInvoiceRequest](https://apis.io/schemas/now-payments/now-payments-create-invoice-request/)
+- [CreatePaymentRequest](https://apis.io/schemas/now-payments/now-payments-create-payment-request/)
+- [CreatePayoutRequest](https://apis.io/schemas/now-payments/now-payments-create-payout-request/)
+- [CurrenciesResponse](https://apis.io/schemas/now-payments/now-payments-currencies-response/)
+- [EstimateResponse](https://apis.io/schemas/now-payments/now-payments-estimate-response/)
+- [InvoiceResponse](https://apis.io/schemas/now-payments/now-payments-invoice-response/)
+- [MinAmountResponse](https://apis.io/schemas/now-payments/now-payments-min-amount-response/)
+- [PaymentListResponse](https://apis.io/schemas/now-payments/now-payments-payment-list-response/)
+- [PaymentResponse](https://apis.io/schemas/now-payments/now-payments-payment-response/)
+- [PaymentStatusResponse](https://apis.io/schemas/now-payments/now-payments-payment-status-response/)
+- [PayoutResponse](https://apis.io/schemas/now-payments/now-payments-payout-response/)
+- [PayoutStatusResponse](https://apis.io/schemas/now-payments/now-payments-payout-status-response/)
+- [StatusResponse](https://apis.io/schemas/now-payments/now-payments-status-response/)
 - [Payment](https://apis.io/schemas/now-payments/payment/)
 - [Payout](https://apis.io/schemas/now-payments/payout/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Now Payments Context](https://apis.io/jsonld/now-payments/now-payments-context/)
 
 #### Examples (3)
 
@@ -123,23 +145,31 @@ Postman and Open Collection request collections.
 - [NOWPayments Authentication Payouts API](https://apis.io/collections/now-payments/open-now-payments-payouts-api/)
 - [NOWPayments Authentication Status API](https://apis.io/collections/now-payments/open-now-payments-status-api/)
 
-#### Governance rules (1)
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [NOWPayments Currencies Api Certification Overlay](https://apis.io/overlays/now-payments/now-payments-currencies-api-certification-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [NOWPayments — jsonschema rules](https://apis.io/rules/now-payments/now-payments-jsonschema-spectral-rules/)
+- [NOWPayments API Rules](https://apis.io/rules/now-payments/now-payments-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Now Payments Authentication](https://apis.io/security/now-payments/now-payments-authentication/)
-- [Now Payments Domain Security](https://apis.io/security/now-payments/now-payments-domain-security/)
+- [NOWPayments Authentication](https://apis.io/security/now-payments/now-payments-authentication/)
+- [NOWPayments Domain Security](https://apis.io/security/now-payments/now-payments-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
+- [NOWPayments Plans Pricing](https://apis.io/plans/now-payments/now-payments-plans-pricing/)
 - [Plans](https://apis.io/plans/now-payments/plans/)
 
 #### Rate limits (1)
@@ -160,24 +190,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://nowpayments.io)
 - [Pricing](https://nowpayments.io/pricing)
+- [Support](https://nowpayments.io/help)
 - [Blog](https://nowpayments.io/blog)
-- [Terms of service](https://nowpayments.io/terms)
-- [Privacy policy](https://nowpayments.io/privacy)
+- [Security](https://nowpayments.io/help/security)
+- [Terms of service](https://sandbox.nowpayments.io/doc/tos.pdf?v=1.1)
+- [Privacy policy](https://sandbox.nowpayments.io/doc/privacy-policy.pdf)
 
 ## API Evangelist rating
 
-**Kin Score 30.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 52.6 |
+| Discoverability | 73.2 |
+| Contract quality | 57.3 |
 | Contract governance | 9.8 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 41.7 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 24.8** — agent-aware
+**Agent readiness 34.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -187,7 +219,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
@@ -200,8 +232,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.7** — Payments
+**Regulatory alignment 5.4** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/now-payments/](https://apis.io/providers/now-payments/).
 
