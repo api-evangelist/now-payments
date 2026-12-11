@@ -190,6 +190,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://nowpayments.io)
 - [Pricing](https://nowpayments.io/pricing)
+- [Sign up](https://account.nowpayments.io/create-account)
 - [Support](https://nowpayments.io/help)
 - [Blog](https://nowpayments.io/blog)
 - [Security](https://nowpayments.io/help/security)
